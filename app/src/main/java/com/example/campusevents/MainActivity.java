@@ -83,8 +83,6 @@ public class MainActivity extends AppCompatActivity {
             // TODO 7 (lab slide 11): call startActivity() with your Intent.
             //   Then delete the placeholder Toast below.
             startActivity(intent);
-
-            Toast.makeText(this, "TODO: open Event Details", Toast.LENGTH_SHORT).show();
         });
     }
 }
